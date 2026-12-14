@@ -10,6 +10,7 @@ The analysis uses Python and data visualisation libraries to identify patterns a
 - Columns: 32
 - Records after duplicate removal: 87,396
 - Dataset file: `hotel_bookings.csv`
+- Kaggle dataset attribution
 
 ## 3. Tools and Technologies
 - Python
